@@ -10,9 +10,9 @@
     "typecheck": "tsc --noEmit"
   },
   "dependencies": {
-    "ai": "^4.3.0",
-    "@ai-sdk/anthropic": "^1.2.0",
-    "@ai-sdk/openai": "^1.3.0",
+    "ai": "^7.0.185",
+    "@ai-sdk/anthropic": "^4.0.112",
+    "@ai-sdk/openai": "^4.0.126",
     "@modelcontextprotocol/sdk": "^1.12.1",
     "better-sqlite3": "^11.8.1",
     "@whiskeysockets/baileys": "^6.7.8",
